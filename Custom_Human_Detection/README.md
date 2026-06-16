@@ -3,7 +3,6 @@
 This section documents the workflow used for training a custom YOLOv8 human detection model using the VisDrone dataset.
 
 The focus was on understanding the complete training pipeline rather than only running inference.
-
 ---
 
 # Model Used
